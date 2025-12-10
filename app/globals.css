@@ -1,26 +1,78 @@
-@import "tailwindcss";
+@import url('https://fonts.googlepis.com/css?family=Inter:ital,opsz,wght@0.14..32,100..900;1,14..32,100..900&family=Story+Script&family=Syne:wght@400..800&display=swap');
+@import 'tailwindcss';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+@import 'remixIcon/fonts/remixIcon.css';
+:root{
+    --primary:#e867ea;
+    --secondary: #20dcfb;
+    --body-color: #060a10;
+    --white: #fff;
+    --black: #000;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+    --Sync:"Sync", sans-serif;
+    --StoryScript:"Story Script", sans-serif;
+    --Inter:"Inter", sans-serif;
+
+    --transition-regular:0.3s;
+    --transition-slow:0.6s ;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.Syne{
+    font-family: var(--Syne);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.StoryScript{
+    font-family: var(--StoryScript);
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.Inter{
+    font-family: var(--Inter);
+}
+
+*{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: var(--body-color);
+    color: var(--white);
+}
+
+
+/* navbar  */
+.nav-menu{
+    position: relative;
+    padding: 5px;
+    transition: var(--transition-regular);
+}
+
+.nav-menu::after,
+.nav-menu::before{
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 0%;
+    transition: var(--transition-regular);
+}
+
+.nav-menu::after{
+    top:0;
+    left: 0;
+    background-color: var(--secondary);
+}
+
+.nav-menu::before{
+    bottom:0;
+    right: 0;
+    background-color: var(--primary);
+}
+
+.nav-menu:hover::after,
+.nav-menu:hover::before{
+    width: 100%;
+}
+
+.active-nav::after,
+.active-nav::before{
+    width: 100%;
 }
