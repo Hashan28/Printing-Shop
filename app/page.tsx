@@ -1,8 +1,11 @@
 import React from 'react'
+import Index from './Sections/Index'
 
 const page = () => {
   return (
-    <h1>page</h1>
+    <>
+      <Index/>
+    </>
   )
 }
 

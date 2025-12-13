@@ -76,3 +76,37 @@ body{
 .active-nav::before{
     width: 100%;
 }
+
+ /* Hero section  */
+ .Hero{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+
+ .section-bg{
+    background-image: url(../public/bg-element.png);
+    position: relative;
+    z-index:1;
+ }
+
+ .section-bg:after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(at center center, #02010100 0%, #060A10 65%);
+    z-index: -1;
+ }
+
+
+ /* About  */
+ .counter h2,
+ .counter span{
+    color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: var(--white);
+ }

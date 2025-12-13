@@ -22,10 +22,10 @@ const Navbar = () => {
     }
 
     return (
-        <nav className="fixed top-0 left-0 top-0 w-full z-50 bg-(--body-color) transition-all duration-500">
+        <nav className="fixed left-0 top-0 w-full z-50 bg-(--body-color) transition-all duration-500">
             <div className="flex justify-between item-center px-[8%] lg:px-[12%] py-4">
                 <div className="flex flex-col leading-tight">
-                    <button onClick={handleLogoClick}>
+                    <button onClick={handleLogoClick} className="text-5xl StoryScript text-white drop-shadow-md pointer-cursor">
                         <span className="text-cyan-400">Print</span>Hub
                         <span className="text-cyan-400">3D</span>
                     </button>
