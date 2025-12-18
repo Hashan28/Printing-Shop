@@ -110,3 +110,8 @@ body{
     -webkit-text-stroke-width: 1px;
     -webkit-text-stroke-color: var(--white);
  }
+
+ /* services  */
+ .service-bg:after{
+    background-image: radial-gradient(at center center, #0201015b 0%, #060a10 65%);
+ }
