@@ -112,6 +112,9 @@ body{
  }
 
  /* services  */
- .service-bg:after{
+ .service-bg:after,
+ .project-bg:after,
+ .footer-bg:after{
     background-image: radial-gradient(at center center, #0201015b 0%, #060a10 65%);
  }
+
