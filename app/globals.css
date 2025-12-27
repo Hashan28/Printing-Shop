@@ -1,7 +1,8 @@
 @import url('https://fonts.googlepis.com/css?family=Inter:ital,opsz,wght@0.14..32,100..900;1,14..32,100..900&family=Story+Script&family=Syne:wght@400..800&display=swap');
 @import 'tailwindcss';
 @import 'bootstrap-icons/font/bootstrap-icons.css';
-@import 'remixIcon/fonts/remixIcon.css';
+@import "remixicon/fonts/remixicon.css";
+
 :root{
     --primary:#e867ea;
     --secondary: #20dcfb;
